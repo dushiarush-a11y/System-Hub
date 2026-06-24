@@ -1,0 +1,76 @@
+{
+  "refresh_interval_ms": 1500,
+  "always_on_top": false,
+  "minimize_to_tray": true,
+  "start_with_windows": true,
+  "start_minimized": false,
+  "theme": "green",
+  "alert_cpu_threshold": 90,
+  "alert_ram_threshold": 90,
+  "alert_cooldown_seconds": 120,
+  "hotkey_show_hide": "ctrl+shift+h",
+  "hotkey_overlay": "ctrl+shift+o",
+  "overlay_enabled": true,
+  "overlay_auto_context": true,
+  "overlay_opacity": 0.92,
+  "overlay_position": "top-right",
+  "weather_city": "London",
+  "weather_lat": 40.7128,
+  "weather_lon": -74.006,
+  "clipboard_history": [],
+  "clipboard_max_items": 25,
+  "scheduled_launches": [],
+  "known_games": [],
+  "shortcuts": [
+    {
+      "name": "Google",
+      "type": "url",
+      "target": "https://www.google.com"
+    },
+    {
+      "name": "Chrome",
+      "type": "app",
+      "target": "chrome"
+    },
+    {
+      "name": "Edge",
+      "type": "app",
+      "target": "msedge"
+    },
+    {
+      "name": "Explorer",
+      "type": "app",
+      "target": "explorer"
+    },
+    {
+      "name": "Notepad",
+      "type": "app",
+      "target": "notepad"
+    },
+    {
+      "name": "Calculator",
+      "type": "app",
+      "target": "calc"
+    },
+    {
+      "name": "Settings",
+      "type": "url",
+      "target": "ms-settings:"
+    },
+    {
+      "name": "Terminal",
+      "type": "app",
+      "target": "wt"
+    },
+    {
+      "name": "Task Manager",
+      "type": "app",
+      "target": "taskmgr"
+    },
+    {
+      "name": "Downloads",
+      "type": "folder",
+      "target": "%USERPROFILE%\\Downloads"
+    }
+  ]
+}
